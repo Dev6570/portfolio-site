@@ -88,6 +88,10 @@
     padding:96px 0 64px;
     border-bottom:1px solid var(--line);
   }
+  .profile-photo{
+    display:block; width:160px; height:160px; object-fit:cover; border-radius:50%;
+    border:1px solid var(--brass); padding:4px; background:var(--paper-raised); margin-bottom:28px;
+  }
   .eyebrow{
     font-family:var(--mono); font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase;
     color:var(--brass); margin-bottom:18px;

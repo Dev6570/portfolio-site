@@ -102,6 +102,8 @@ async function run(){
 
   assert(doc1.getElementById("resumeBtn").href.endsWith("/resume.pdf") && fs.existsSync(path.join(ROOT, "resume.pdf")), "resume button links to the shipped PDF");
 
+  assert(doc1.querySelector(".profile-photo").getAttribute("src") === "profile.jpg" && fs.existsSync(path.join(ROOT, "profile.jpg")), "profile photo points to the shipped image");
+
   const shippedProjects = doc1.querySelectorAll("#projectsList .record");
   assert(shippedProjects.length === 4, "all four real projects rendered: " + shippedProjects.length);
   const clinicLink = [...doc1.querySelectorAll("#projectsList a")].find(a => a.href.includes("clinic-appointment-system"));
