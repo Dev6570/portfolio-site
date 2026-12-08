@@ -209,5 +209,13 @@
     .hero{padding:48px 0 40px;}
     section.record-section{padding:44px 0;}
     .wrap{padding:0 16px;}
-    .top-bar{padding:8px 16px;}
+    .top-bar{padding:8px 12px; gap:8px; justify-content:space-between;}
+    .top-bar a{letter-spacing:0.02em;}
+    .top-bar .theme-toggle{flex-shrink:0; padding:0 10px;}
+  }
+
+  @media (max-width: 360px){
+    .top-bar{padding:8px; gap:4px;}
+    .top-bar a{font-size:0.62rem; letter-spacing:0;}
+    .top-bar .theme-toggle{font-size:0.62rem; padding:0 6px;}
   }
