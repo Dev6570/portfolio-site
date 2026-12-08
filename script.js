@@ -39,14 +39,16 @@
   const defaultProfile = {
     name: "Debabrata Nath",
     title: "Student - Aspiring AI Engineer",
-    bio: "I'm a Computer Science student focused on full-stack development and AI engineering. I recently built a production-grade clinic management system with role-based access control using React and FastAPI, and am currently exploring retrieval-augmented generation (RAG) systems. I'm interested in the intersection of practical software engineering and applied LLM development.",
+    bio: "I'm a Computer Science student focused on full-stack development and AI engineering. I've built a clinic management system with role-based access control using React and FastAPI, and an LLM-powered data pipeline using Python, MongoDB and FastAPI. I'm currently exploring retrieval-augmented generation (RAG) systems. I'm interested in the intersection of practical software engineering and applied LLM development.",
     email: "debabrata6570@gmail.com",
     location: "Bhubaneswar, Odisha",
-    resume: null   // e.g. "resume.pdf" - path to a PDF file you add to the repo, or null to hide the button
+    resume: "resume.pdf"   // e.g. "resume.pdf" - path to a PDF file you add to the repo, or null to hide the button
   };
 
   const defaultProjects = [
-    { title: "Clinic Appointment System", description: "Production-grade clinic management system with role-based access control.", url: "https://github.com/Dev6570/clinic-appointment-system", tags: ["React", "FastAPI", "RBAC"], status: "active" },
+    { title: "AI Intelligence Pipeline", description: "Collects research paper and product data, resolves duplicate entities, stores the results in MongoDB and serves them through a FastAPI backend. Includes LLM-based structured extraction.", url: "https://github.com/Dev6570/AI-Intelligence-Pipeline", tags: ["Python", "LLM", "MongoDB", "FastAPI"], status: "active" },
+    { title: "Job & Internship Management Portal", description: "Final-year group project connecting students, companies and admins. I built the Auth, RBAC and Admin module end to end: JWT access and refresh tokens, admin APIs, audit logging and tests.", url: null, tags: ["FastAPI", "PostgreSQL", "React", "Docker"], status: "in progress" },
+    { title: "Clinic Appointment System", description: "Clinic management system with JWT authentication, role-based access control across four roles, login rate limiting and audit logging.", url: "https://github.com/Dev6570/clinic-appointment-system", tags: ["React", "FastAPI", "PostgreSQL", "JWT/RBAC"], status: "active" },
     { title: "Portfolio Site", description: "This site itself - a static, dependency-light portfolio with a jsdom-based functional test harness.", url: "https://github.com/Dev6570/portfolio-site", tags: ["HTML", "CSS", "JavaScript"], status: "active" }
   ];
 

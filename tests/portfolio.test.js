@@ -100,8 +100,10 @@ async function run(){
   assert(doc1.getElementById("heroTitle").textContent.includes("AI Engineer"), "real profile title rendered");
   assert(doc1.querySelector("#contactLinks a[href='mailto:debabrata6570@gmail.com']"), "real email rendered as a mailto link");
 
+  assert(doc1.getElementById("resumeBtn").href.endsWith("/resume.pdf") && fs.existsSync(path.join(ROOT, "resume.pdf")), "resume button links to the shipped PDF");
+
   const shippedProjects = doc1.querySelectorAll("#projectsList .record");
-  assert(shippedProjects.length === 2, "both real projects rendered: " + shippedProjects.length);
+  assert(shippedProjects.length === 4, "all four real projects rendered: " + shippedProjects.length);
   const clinicLink = [...doc1.querySelectorAll("#projectsList a")].find(a => a.href.includes("clinic-appointment-system"));
   assert(!!clinicLink, "clinic-appointment-system project links to the real GitHub repo");
 
